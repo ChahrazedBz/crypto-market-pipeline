@@ -11,6 +11,6 @@ volume patterns, and compares Polars, Pandas and Spark on the same job.
     python src/analyze.py
     pytest -q
 
-Spark needs Java. Google Colab already has it.
+
 
 
