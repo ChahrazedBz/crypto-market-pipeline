@@ -1,0 +1,8 @@
+polars
+pandas
+numpy
+matplotlib
+pyarrow
+psutil
+pyspark
+pytest

@@ -1,0 +1,22 @@
+{
+  "rows": 87547520,
+  "cpus": 2,
+  "ram_gb": 13.6,
+  "engines": {
+    "polars": {
+      "status": "ok",
+      "median_seconds": 11.38,
+      "peak_memory_gb": 0.4,
+      "matches_first_engine": true
+    },
+    "pandas": {
+      "status": "failed, see results/bars_pandas.log"
+    },
+    "spark": {
+      "status": "ok",
+      "median_seconds": 62.65,
+      "peak_memory_gb": 1.27,
+      "matches_first_engine": true
+    }
+  }
+}
