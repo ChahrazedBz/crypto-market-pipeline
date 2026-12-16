@@ -13,7 +13,4 @@ volume patterns, and compares Polars, Pandas and Spark on the same job.
 
 Spark needs Java. Google Colab already has it.
 
-## Results
-Add your own table and chart here after running on real data.
 
-Built with the help of an AI assistant.
